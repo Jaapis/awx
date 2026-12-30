@@ -4,8 +4,8 @@ jq  # used for indirect host counting feature
 asn1
 azure-identity
 azure-keyvault
-boto3
-botocore
+boto3>=1.43.117
+botocore>=1.43.117
 Brotli>=1.2.1  # CVE-2026-111497, required by aiohttp[speedups]
 cachetools  # Used by awx/conf/settings.py for TTLCache
 channels
